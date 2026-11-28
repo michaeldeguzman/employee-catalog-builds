@@ -65,7 +65,7 @@ Good places to start:
 
 ## Notes on this copy
 
-- The text files are a sanitized export. Tenant names, user identities, local paths and OutSystems asset, environment and build keys were replaced with placeholders, so URLs such as `your-tenant-dev.outsystems.app` and the keys do not resolve to a real tenant.
+- The text files are a sanitized export. Tenant names, user identities, local paths and OutSystems asset, environment and build keys were replaced with placeholders, so URLs such as `your-tenant-dev.outsystems.app` and the keys do not resolve to a real tenant. Model object keys in the graph comparison files are left as they are.
 - The `.oml` files in `OML/` are included unedited, so readers have the final apps. Their author stamps contain the author's work email, they keep their original model object keys, and the MentorWeb model contains the Development tenant hostname once.
 - Recordings, raw agent session logs and `.xre` exports are not included.
 - The files refer to a shared, read-only base workspace called SDD Base, which holds generic steering and guides. It is not part of this repo.
@@ -73,4 +73,4 @@ Good places to start:
 
 ## Reproducing
 
-This repo is mostly documentation. The only runnable pieces are the two `.oml` files, which you open in ODC Studio. To redo a build you need an ODC tenant, the OutSystems MCP server and Kiro or a similar agent. Start from `MCP/templates/requirements.md` or `MentorWeb/templates/requirements.md` and follow the flow in the steering file.
+This repo is mostly documentation. The only runnable pieces are the two `.oml` files, an ODC Studio export of the app. To redo a build you need an ODC tenant, the OutSystems MCP server and Kiro or a similar agent. Start from `MCP/templates/requirements.md` or `MentorWeb/templates/requirements.md` and follow the flow in the steering file.
