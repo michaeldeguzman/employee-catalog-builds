@@ -25,6 +25,11 @@ Employee Catalog is a read-only staff directory built as a Reactive Web app.
 
 Both builds follow the same flow: requirements, build, verify against the requirements, then each later change as its own spec. The `add-department` change was applied to both.
 
+## Follow-up builds
+
+- [feedbacknotes-build](https://github.com/michaeldeguzman/feedbacknotes-build): the first test of the opt-in graph diff in SDD Base, including an empty-state change spec.
+- [assetcheckout-build](https://github.com/michaeldeguzman/assetcheckout-build): a test of the summary check, the two log checks and the scaffold's "Change it" path. Its lessons went into SDD Base.
+
 ## Repository layout
 
 ```
